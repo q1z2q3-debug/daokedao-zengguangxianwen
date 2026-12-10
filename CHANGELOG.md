@@ -2,7 +2,8 @@
 - 新出 APK：`daokedao-zengguangxianwen-v0.4.0.apk`（包名 `com.runze.daokedaozengguangxianwen`，versionCode 4000／versionName 0.4.0，零权限、断网可读）。
 - 内含 58 课页（课页音轨内嵌 base64）、`book.html` 合册、`index.html`、`课次表.html`、`img/` 58 幅句图、`fig/` 58 份线谱；宋体 400／700 两档子集内嵌（1768 字）。
 - 正式证书 `runze-release` 重签（v1/v2/v3 全 true），zipalign 4 通过，断链 0，`AndroidManifest` 无 uses-permission。
-- `docs/dl/` 上线并出 `SHA256SUMS.txt`；书首页「安卓安装包」下载块自动出；Release `apk-v0.4.0`。
+- `docs/dl/` 上线并出 `SHA256SUMS.txt`；书首页「安卓安装包」下载块自动出；Release `apk-v0.4.1`。
+- 回归审计 `AUDIT-v0.4.1.md`：1 部 1 通过（清单／签名／权限字体／断链／校验与二维码）。
 
 ## v0.4.0 · 2026-12-10 · 合册
 - 新出合册：`book/润泽说 道可道之增广贤文·通释.md`（母本，全卷正文）＋`book/增广贤文·阅读版.html`（单文件自包含，1.7 MB，零外链、零脚本）。
