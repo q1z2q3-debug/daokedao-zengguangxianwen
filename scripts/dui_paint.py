@@ -9416,6 +9416,30 @@ def zg_lessons():
             (cell(jue_book, w_face_heart_friend), "千经万典，孝义为先",
              cell(gate, sword), "一字入公门，九牛拖不出"),
         ]),
+        54: ("衙门八字开", "卷下", "课", [
+            (cell(gate, coins), "衙门八字开，有理无钱莫进来",
+             cell(coins, porridge_pot), "富从升合起，贫因不算来"),
+            (cell(w_ink_paper, gate), "家中无才子，官从何处来",
+             cell(water_clock, stele), "万事不由人计较，一生都是命安排"),
+            (cell(traveler, road_end), "急行慢行，前程只有多少路",
+             cell(rain_sky, eyes_brows), "人间私语，天闻若雷"),
+        ]),
+        55: ("暗室亏心", "卷下", "课", [
+            (cell(eyes_brows, flame), "暗室亏心，神目如电",
+             cell(flame, talisman), "一毫之恶，劝人莫作"),
+            (cell(w_face_heart_friend, crowd_door), "一毫之善，与人方便",
+             cell(sword, w_face_heart_friend), "欺人是祸，饶人是福"),
+            (cell(sun_clear, eyes_brows), "天眼恢恢，报应甚速",
+             cell(w_ink_paper, incense_burner), "圣贤言语，神钦鬼伏"),
+        ]),
+        56: ("人各有心", "卷下", "课", [
+            (cell(crowd_door, w_face_heart_friend), "人各有心，心各有见",
+             cell(traveler, eyes_brows), "口说不如身逢，耳闻不如目见"),
+            (cell(crowd_door, sword), "养军千日，用在一朝",
+             cell(gate, coins), "国清才子贵，家富轩骄"),
+            (cell(sword, w_face_heart_friend), "利刀割体痕易合，恶语伤人恨不消",
+             cell(w_snow_frost_hair, talisman), "公道世间唯白发，贵人头上不曾饶"),
+        ]),
     }
 
 
