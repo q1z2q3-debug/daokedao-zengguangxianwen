@@ -9005,6 +9005,30 @@ def zg_lessons():
             (cell(horse, w_visit), "路遥知马力 · 事久见人心",
              cell(w_cross_hands, silk_reel), "两人一般心 · 一人一般心"),
         ]),
+        4: ("马行无力", "卷上", "课", [
+            (cell(horse, hut_fence), "马行无力皆因瘦 · 人不风流只为贫",
+             cell(w_cross_hands, w_chant), "饶人不是痴汉 · 痴汉不会饶人"),
+            (cell(crowd_door, w_face_heart_friend), "是亲不是亲 · 非亲却是亲",
+             cell(stream, hut_fence), "美不美，乡中水 · 亲不亲，故乡人"),
+            (cell(blossom, sun_clear), "莺花犹怕春光老 · 岂可教人枉度春",
+             cell(w_wine_pot_tea_stove, traveler), "相逢不饮空归去 · 洞口桃花也笑人"),
+        ]),
+        5: ("红粉佳人", "卷上", "课", [
+            (cell(peony_butterfly, coins), "红粉佳人休使老 · 风流浪子莫教贫",
+             cell(guest_bed, road_end), "在家不会迎宾客 · 出外方知少主人"),
+            (cell(coins, w_herbs_strings), "黄金无假 · 阿魏无真",
+             cell(crowd_door, w_face_heart_friend), "客来主不顾 · 应恐是痴人"),
+            (cell(crowd_door, mountain_layers), "贫居闹市无人问 · 富在深山有远亲",
+             cell(w_chant, crowd_door), "谁人背后无人说 · 哪个人前不说人"),
+        ]),
+        6: ("有钱道真语", "卷上", "课", [
+            (cell(coins, w_chant), "有钱道真语 · 无钱语不真",
+             cell(w_wine_pot_tea_stove, w_wine_tea_named), "不信但看筵中酒 · 杯杯先劝有钱人"),
+            (cell(crowd_door, hut_fence), "闹里有钱 · 静处安身",
+             cell(rain, dust_pot), "来如风雨 · 去似微尘"),
+            (cell(waves, road_end), "长江后浪推前浪 · 世上新人赶旧人",
+             cell(moon_water, peach_spring), "近水楼台先得月 · 向阳花木早逢春"),
+        ]),
     }
 
 
