@@ -9178,6 +9178,31 @@ def zg_lessons():
             (cell(stele, w_chant), "生不论魂 · 死不认尸",
              cell(crowd_door, guest_bed), "父母恩深终有别 · 夫妻义重也分离"),
         ]),
+
+        25: ("人生似鸟同林", "卷上", "课", [
+            (cell(bamboo, crowd_door), "人生似鸟同林宿 · 大限来时各自飞",
+             cell(w_face_heart_friend, cart), "人善被人欺 · 马善被人骑"),
+            (cell(coins, path_flowers), "人无横财不富 · 马无野草不肥",
+             cell(w_face_heart_friend, eyes_brows), "人恶人怕天不怕 · 人善人欺天不欺"),
+            (cell(talisman, stele), "善恶到头终有报 · 只争来早与来迟",
+             cell(waves, sun_clear), "黄河尚有澄清日 · 岂可人无得运时"),
+        ]),
+        26: ("得宠思辱", "卷上", "课", [
+            (cell(gate, hut_fence), "得宠思辱 · 安居虑危",
+             cell(sword, w_wall_pass), "念念有如临敌日 · 心心常似过桥时"),
+            (cell(sword, blossom), "英雄行险道 · 富贵似花枝",
+             cell(blossom, rain_sky), "人情莫道春光好 · 只怕秋来有冷时"),
+            (cell(traveler, road_end), "送君千里 · 终须一别",
+             cell(eyes_brows, crowd_door), "但将冷眼看螃蟹 · 看你横行到几时"),
+        ]),
+        27: ("见事莫说", "卷上", "课", [
+            (cell(w_chant, eyes_brows), "见事莫说 · 问事不知",
+             cell(gate, hut_fence), "闲事休管 · 无事早归"),
+            (cell(crowd_door, stele), "假缎染就真红色 · 也被旁人说是非",
+             cell(talisman, sword), "善事可作 · 恶事莫为"),
+            (cell(coins, w_face_heart_friend), "许人一物 · 千金不移",
+             cell(mountain_layers, jue_book), "龙生龙子 · 虎生豹儿"),
+        ]),
     }
 
 
