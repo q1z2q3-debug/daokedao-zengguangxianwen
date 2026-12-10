@@ -9203,6 +9203,23 @@ def zg_lessons():
             (cell(coins, w_face_heart_friend), "许人一物 · 千金不移",
              cell(mountain_layers, jue_book), "龙生龙子 · 虎生豹儿"),
         ]),
+
+        28: ("龙游浅水遭虾", "卷上", "课", [
+            (cell(waves, stream_curves), "龙游浅水遭虾戏 · 虎落平阳被犬欺",
+             cell(stele, pagoda), "一举首登龙虎榜 · 十年身到风凰池"),
+            (cell(library_pavilion, w_ink_paper), "十年窗下无人问 · 一举成名天下知",
+             cell(coins, w_wine_pot_tea_stove), "酒债寻常行处有 · 人生七十古来稀"),
+            (cell(crowd_door, porridge_pot), "养儿待老 · 积谷防饥",
+             cell(spring_grass, path_flowers), "鸡豚狗彘之畜 · 无失其时"),
+        ]),
+        29: ("数家之口", "卷上", "课", [
+            (cell(porridge_pot, crowd_door), "数家之口 · 可以无饥矣",
+             cell(coins, w_chant), "常将有日思无日 · 莫把无时当有时"),
+            (cell(pagoda, waves), "时来风送腾王阁 · 运去雷轰荐福碑",
+             cell(gate, eyes_brows), "入门休问荣枯事 · 观看容颜便得知"),
+            (cell(stele, coins), "官清书吏瘦 · 神灵庙祝肥",
+             cell(sword, flame), "息却雷霆之怒 · 罢却虎狼之威"),
+        ]),
     }
 
 
