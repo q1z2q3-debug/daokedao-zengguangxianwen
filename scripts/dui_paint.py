@@ -9392,6 +9392,30 @@ def zg_lessons():
             (cell(flame, crowd_door), "自家心里急，他人未知忙",
              cell(coins, talisman), "贫无达士将金赠，病有高人说药方"),
         ]),
+        51: ("触来莫与说", "卷下", "课", [
+            (cell(flame, traveler), "触来莫与说，事过心清凉",
+             cell(mountain_layers, blossom), "秋至满山多秀色，春来无处不花香"),
+            (cell(crowd_door, eyes_brows), "凡人不可貌相，海水不可斗量",
+             cell(stream_curves, hut_fence), "清清之水，为土所防"),
+            (cell(w_wine_pot_tea_stove, flame), "济济之士，为酒所伤",
+             cell(bamboo, dew_blossom), "蒿草之下，或有兰香"),
+        ]),
+        52: ("茅茨之屋", "卷下", "课", [
+            (cell(hut_fence, stele), "茅茨之屋，或有侯王",
+             cell(gate, porridge_pot), "无限朱门生饿殍，几多白屋出卿"),
+            (cell(w_wine_pot_tea_stove, moon_water), "醉后乾坤大，壶中日月长",
+             cell(water_clock, mountain_layers), "万事皆已定，浮生空白茫"),
+            (cell(coins, w_face_heart_friend), "千里送毫毛，礼轻仁义重",
+             cell(crowd_door, talisman), "一人传虚，百人传实"),
+        ]),
+        53: ("世事明如镜", "卷下", "课", [
+            (cell(eyes_brows, rain_sky), "世事明如镜，前程暗似漆",
+             cell(water_clock, cart), "光阴黄金难买，一世如驹过隙"),
+            (cell(spring_grass, porridge_pot), "良田万倾，日食一升",
+             cell(library_pavilion, guest_bed), "大厦千间，夜眠八尺"),
+            (cell(jue_book, w_face_heart_friend), "千经万典，孝义为先",
+             cell(gate, sword), "一字入公门，九牛拖不出"),
+        ]),
     }
 
 
