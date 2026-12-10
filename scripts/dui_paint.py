@@ -9440,6 +9440,22 @@ def zg_lessons():
             (cell(sword, w_face_heart_friend), "利刀割体痕易合，恶语伤人恨不消",
              cell(w_snow_frost_hair, talisman), "公道世间唯白发，贵人头上不曾饶"),
         ]),
+        57: ("有钱堪出众", "卷下", "课", [
+            (cell(coins, crowd_door), "有钱堪出众，无衣懒出门",
+             cell(gate, stele), "为官须作相，及第必争先"),
+            (cell(spring_grass, bamboo), "苗从地发，树向枝分",
+             cell(w_face_heart_friend, hut_fence), "父子和而家不退，兄弟和而家不分"),
+            (cell(stele, talisman), "官有正条，民有和约",
+             cell(incense_burner, traveler), "闲时不烧香，急时抱佛脚"),
+        ]),
+        58: ("幸生太平无事", "卷下", "课", [
+            (cell(sun_clear, w_snow_frost_hair), "幸生太平无事日，恐逢年老不多时",
+             cell(sword, crowd_door), "国乱思良将，家贫思贤妻"),
+            (cell(stream_curves, spring_grass), "池塘积水须防旱，田地勤耕足养家",
+             cell(bamboo, moon_water), "根深不怕风爷，树正无愁月影斜"),
+            (cell(crowd_door, stele), "奉劝君子，各宜守己",
+             cell(stele, sun_clear), "只此程式，万无一失"),
+        ]),
     }
 
 
