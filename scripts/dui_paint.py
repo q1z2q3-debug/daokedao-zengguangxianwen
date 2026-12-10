@@ -9344,6 +9344,30 @@ def zg_lessons():
             (cell(crowd_door, road_end), "兄弟相害 · 不如自生",
              cell(pagoda, coins), "合理可作 · 小利莫争"),
         ]),
+        45: ("牡丹花好空入", "卷下", "课", [
+            (cell(peony_butterfly, blossom), "牡丹花好空入目，枣花虽小结实成",
+             cell(dew_blossom, coins), "欺老莫欺小，欺人心不明"),
+            (cell(spring_grass, sun_clear), "随分耕锄收地利，他时饱满谢苍天",
+             cell(flame, water_clock), "得忍且忍，得耐且耐"),
+            (cell(flame, mountain_layers), "不忍不耐，小事成大",
+             cell(sword, coins), "相论逞英雄，家计渐渐退"),
+        ]),
+        46: ("贤妇令夫贵", "卷下", "课", [
+            (cell(w_face_heart_friend, gate), "贤妇令夫贵，恶妇令夫败",
+             cell(crowd_door, sun_clear), "一人有庆，兆民咸赖"),
+            (cell(w_snow_frost_hair, mountain_steep), "人老心未老，人穷志莫穷",
+             cell(blossom, water_clock), "人无千日好，花无百日红"),
+            (cell(sword, eyes_brows), "杀人可恕，情理难容",
+             cell(coins, hut_fence), "乍富不知新受用，乍贫难改旧家风"),
+        ]),
+        47: ("座上客常满", "卷下", "课", [
+            (cell(crowd_door, w_wine_pot_tea_stove), "座上客常满，樽中酒不空",
+             cell(hut_fence, boatman), "屋漏更遭连年雨，行船又遇打头风"),
+            (cell(bamboo, fish), "笋因落箨方成竹，鱼为奔波始化龙",
+             cell(bamboo, w_snow_frost_hair), "记得少年骑竹马，看看又是白头翁"),
+            (cell(stele, sword), "礼义生于富足，盗贼出于贫穷",
+             cell(moon_water, waves), "天上众星皆拱北，世间无水不朝东"),
+        ]),
     }
 
 
