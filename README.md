@@ -4,6 +4,7 @@
 
 - 在线阅读：https://q1z2q3-debug.github.io/daokedao-zengguangxianwen/
 - 课次表：https://q1z2q3-debug.github.io/daokedao-zengguangxianwen/课次表.html
+- 安卓安装包（离线全卷 · 零权限）：https://q1z2q3-debug.github.io/daokedao-zengguangxianwen/dl/daokedao-zengguangxianwen-v0.4.0.apk
 - 合册（单文件 · 离线可读）：https://q1z2q3-debug.github.io/daokedao-zengguangxianwen/book.html
 
 ## 体例
