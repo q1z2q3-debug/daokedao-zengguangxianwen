@@ -9245,6 +9245,31 @@ def zg_lessons():
             (cell(blossom, w_face_heart_friend), "一日夫妻 · 百世姻缘",
              cell(boatman, moon_water), "百世修来同船渡 · 千世修来共枕眠"),
         ]),
+
+        33: ("杀人一万", "卷下", "课", [
+            (cell(sword, flame), "杀人一万 · 自损三千",
+             cell(sword, crowd_door), "伤人一语 · 利如刀割"),
+            (cell(blossom, w_snow_frost_hair), "枯木逢春犹再发 · 人无两度再少年",
+             cell(traveler, sun_clear), "未晚先投宿 · 鸡鸣早看天"),
+            (cell(mountain_layers, boatman), "将相胸前堪走马 · 公候肚里好撑船",
+             cell(porridge_pot, coins), "富人思来年 · 穷人思眼前"),
+        ]),
+        34: ("世上若要人情", "卷下", "课", [
+            (cell(coins, w_face_heart_friend), "世上若要人情好 · 赊去物件莫取钱",
+             cell(moon_water, gate), "死生有命 · 富贵在天"),
+            (cell(flame, stele), "击石原有火 · 不击乃无烟",
+             cell(w_ink_paper, library_pavilion), "为学始知道 · 不学亦徒然"),
+            (cell(w_snow_frost_hair, crowd_door), "莫笑他人老 · 终须还到老",
+             cell(hut_fence, porridge_pot), "但能依本分 · 终须无烦恼"),
+        ]),
+        35: ("君子爱财", "卷下", "课", [
+            (cell(coins, talisman), "君子爱财 · 取之有道",
+             cell(blossom, peony_butterfly), "贞妇爱色 · 纳之以礼"),
+            (cell(talisman, stele), "善有善报 · 恶有恶报",
+             cell(water_clock, sun_clear), "不是不报 · 日子不到"),
+            (cell(stele, w_face_heart_friend), "人而无信 · 不知其可也",
+             cell(w_chant, crowd_door), "一人道好 · 千人传实"),
+        ]),
     }
 
 
