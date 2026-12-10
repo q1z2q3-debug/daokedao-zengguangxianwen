@@ -9153,6 +9153,31 @@ def zg_lessons():
             (cell(incense_burner, mountain_layers), "人生不满百 · 常怀千岁忧",
              cell(w_wine_pot_tea_stove, moon_water), "今朝有酒今朝醉 · 明日愁来明日忧"),
         ]),
+
+        22: ("路逢险处难回", "卷上", "课", [
+            (cell(road_end, wind_sweep), "路逢险处难回避 · 事到头来不自由",
+             cell(porridge_pot, w_wine_pot_tea_stove), "药能医假病 · 酒不解真愁"),
+            (cell(w_chant, stream_curves), "人贫不语 · 水平不流",
+             cell(crowd_door, cart), "一家有女百家求 · 一马不行百马忧"),
+            (cell(blossom, moon_water), "有花方酌酒 · 无月不登楼",
+             cell(w_wine_pot_tea_stove, w_face_heart_friend), "三杯通大道 · 一醉解千愁"),
+        ]),
+        23: ("深山毕竟藏猛", "卷上", "课", [
+            (cell(mountain_steep, stream_curves), "深山毕竟藏猛虎 · 大海终须纳细流",
+             cell(blossom, moon_water), "惜花须检点 · 爱月不梳头"),
+            (cell(w_face_heart_friend, peony_butterfly), "大抵选他肌骨好 · 不擦红粉也风流",
+             cell(guest_bed, gate), "受恩深处宜先退 · 得意浓时便可休"),
+            (cell(crowd_door, stele), "莫待是非来入耳 · 从前恩爱反为仇",
+             cell(moon_water, angler), "留得五湖明月在 · 不愁无处下金钩"),
+        ]),
+        24: ("休别有鱼处", "卷上", "课", [
+            (cell(lotus_fish, stream_curves), "休别有鱼处 · 莫恋浅滩头",
+             cell(traveler, road_end), "去时终须去 · 再三留不住"),
+            (cell(w_face_heart_friend, w_chant), "忍一句，息一怒 · 饶一着，退一步",
+             cell(cart, w_snow_frost_hair), "三十不豪，四十不富 · 五十将来寻死路"),
+            (cell(stele, w_chant), "生不论魂 · 死不认尸",
+             cell(crowd_door, guest_bed), "父母恩深终有别 · 夫妻义重也分离"),
+        ]),
     }
 
 
