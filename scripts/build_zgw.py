@@ -1012,6 +1012,22 @@ def build_lesson(d):
 
 
 
+def book_block():
+    """合册阅读版入口；docs/book.html 存在才出块。"""
+    f = os.path.join(DOCS, "book.html")
+    if not os.path.exists(f):
+        return ""
+    size = os.path.getsize(f) / 1048576.0
+    return f"""<!-- book:start -->
+<div class="bookdl">
+  <p class="t">合册阅读版（单文件 · 离线可读）</p>
+  <p class="f"><a href="book.html">润泽说 道可道之增广贤文 · 合册</a> · {size:.1f} MB · 封面 · 扉页 · 前言 · 凡例 · 全卷五十八课</p>
+  <p class="s">一次打开，从头读到尾：六格句图内嵌，零外链、零脚本。</p>
+</div>
+<!-- book:end -->
+"""
+
+
 def apk_block():
     """安卓安装包下载块；包不存在则返回空串（重灌资产时会剥掉标记段）。"""
     import glob, hashlib
@@ -1062,6 +1078,10 @@ def index_page(lessons):
 .seg i{{font-style:normal;font-size:11px;color:#a89e8c;letter-spacing:.04em}}
 .seg.done{{background:#f4f1e6;color:#1f2328;border:1px solid #d8d2c4}}
 .seg.todo{{color:#c0b8a8;border:1px dashed #e0d9c9}}
+.bookdl{{margin:26px 0 10px;padding:14px 16px;background:#f7f4ee;border:1px solid #d8d2c4;border-left:3px solid #994433}}
+.bookdl .t{{margin:0 0 6px;font-size:13px;letter-spacing:.14em;color:#994433}}
+.bookdl .f{{margin:4px 0;font-size:14px}}
+.bookdl .s{{margin:4px 0;font-size:12px;color:#7c6d5c}}
 </style>
 
 <div class="lead">
@@ -1086,6 +1106,7 @@ def index_page(lessons):
   <tr><td class="k">四</td><td>说一件自己的事</td><td>这句话在你身上应过没有？说得出一件，才算读过。</td></tr>
 </table>
 
+{book_block()}
 {apk_block()}
 <footer><span>{BOOK}</span><span>五十八课 · 六则一课 · 三百四十八则</span></footer>
 </div>
