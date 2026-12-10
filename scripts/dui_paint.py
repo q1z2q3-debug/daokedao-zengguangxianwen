@@ -9103,6 +9103,31 @@ def zg_lessons():
             (cell(w_chant, w_face_heart_friend), "结交须胜己 · 似我不如无",
              cell(guest_bed, wind_sweep), "但看三五日 · 相见不如初"),
         ]),
+
+        16: ("人情似水分高", "卷上", "课", [
+            (cell(stream_curves, w_cloud_rise), "人情似水分高下 · 世事如云任卷舒",
+             cell(w_chant, crowd_door), "会说说都是 · 不会说无礼"),
+            (cell(sword, w_face_heart_friend), "磨刀恨不利 · 刀利伤人指",
+             cell(coins, hut_fence), "求财恨不得 · 财多害自己"),
+            (cell(w_face_heart_friend, porridge_pot), "知足常足 · 终身不辱",
+             cell(w_face_heart_friend, incense_burner), "知止常止 · 终身不耻"),
+        ]),
+        17: ("有福伤财", "卷上", "课", [
+            (cell(coins, hut_fence), "有福伤财 · 无福伤己",
+             cell(path_flowers, mountain_steep), "差之毫厘 · 失之千里"),
+            (cell(w_walk_climb, road_end), "若登高必自卑 · 若涉远必自迩",
+             cell(w_ink_paper, eyes_brows), "三思而行 · 再思可矣"),
+            (cell(crowd_door, traveler), "使口不如自走 · 求人不如求己",
+             cell(hut_fence, mountain_layers), "小时是兄弟 · 长大各乡里"),
+        ]),
+        18: ("妒财莫妒食", "卷上", "课", [
+            (cell(coins, porridge_pot), "妒财莫妒食 · 怨生莫怨死",
+             cell(w_face_heart_friend, w_snow_frost_hair), "人见白头嗔 · 我见白头喜"),
+            (cell(w_face_heart_friend, stele), "多少少年亡 · 不到白头死",
+             cell(w_wall_pass, gate), "墙有逢 · 壁有耳"),
+            (cell(hut_fence, crowd_door), "好事不出门 · 恶事传千里",
+             cell(w_chant, stele), "贼是小人 · 知过君子"),
+        ]),
     }
 
 
