@@ -9220,6 +9220,31 @@ def zg_lessons():
             (cell(stele, coins), "官清书吏瘦 · 神灵庙祝肥",
              cell(sword, flame), "息却雷霆之怒 · 罢却虎狼之威"),
         ]),
+
+        30: ("饶人算人之本", "卷下", "课", [
+            (cell(w_face_heart_friend, stream_curves), "饶人算人之本 · 输人算人之机",
+             cell(w_chant, crowd_door), "好言难得 · 恶语易施"),
+            (cell(stele, cart), "一言既出 · 驷马难追",
+             cell(talisman, eyes_brows), "道吾好者是吾贼 · 道吾恶者是吾师"),
+            (cell(sword, w_ink_paper), "路逢侠客须呈剑 · 不是才人莫献诗",
+             cell(traveler, library_pavilion), "三人同行 · 必有我师"),
+        ]),
+        31: ("少壮不努力", "卷下", "课", [
+            (cell(traveler, w_snow_frost_hair), "少壮不努力 · 老大徒悲伤",
+             cell(talisman, sun_clear), "人有善愿 · 天必佑之"),
+            (cell(w_wine_pot_tea_stove, water_clock), "莫饮卯时酒 · 昏昏醉到酉",
+             cell(crowd_door, moon_water), "莫骂酉时妻 · 一夜受孤凄"),
+            (cell(spring_grass, path_flowers), "种麻得麻 · 种豆得豆",
+             cell(eyes_brows, stele), "天眼恢恢 · 疏而不漏"),
+        ]),
+        32: ("见官莫向前", "卷下", "课", [
+            (cell(gate, crowd_door), "见官莫向前 · 做客莫在后",
+             cell(porridge_pot, hut_fence), "宁添一斗 · 莫添一口"),
+            (cell(eyes_brows, traveler), "螳螂捕蝉 · 岂知黄雀在后",
+             cell(coins, w_ink_paper), "不求金玉重重贵 · 但愿儿孙个个贤"),
+            (cell(blossom, w_face_heart_friend), "一日夫妻 · 百世姻缘",
+             cell(boatman, moon_water), "百世修来同船渡 · 千世修来共枕眠"),
+        ]),
     }
 
 
