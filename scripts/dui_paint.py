@@ -9270,6 +9270,31 @@ def zg_lessons():
             (cell(stele, w_face_heart_friend), "人而无信 · 不知其可也",
              cell(w_chant, crowd_door), "一人道好 · 千人传实"),
         ]),
+
+        36: ("凡事要好", "卷下", "课", [
+            (cell(crowd_door, talisman), "凡事要好 · 须问三老",
+             cell(stele, mountain_steep), "若争猩 · 便失大道"),
+            (cell(porridge_pot, gate), "年年防饥 · 夜夜防盗",
+             cell(spring_grass, path_flowers), "学者如禾如稻 · 不学者如蒿如草"),
+            (cell(w_wine_pot_tea_stove, w_chant), "遇饮酒时须饮酒 · 得高歌处且高歌",
+             cell(flame, waves), "因风吹火 · 用力不多"),
+        ]),
+        37: ("不因渔父引", "卷下", "课", [
+            (cell(boatman, waves), "不因渔父引 · 怎得见波涛",
+             cell(coins, w_wine_pot_tea_stove), "无求到处人情好 · 不饮从他酒价高"),
+            (cell(w_chant, crowd_door), "知事少时烦恼少 · 识人多处是非多",
+             cell(mountain_steep, sword), "入山不怕伤人虎 · 只怕人情两面刀"),
+            (cell(sword, flame), "强中更有强中手 · 恶人须用恶人磨",
+             cell(blossom, coins), "会使不在家豪富 · 风流不用着衣多"),
+        ]),
+        38: ("光阴似箭", "卷下", "课", [
+            (cell(sun_clear, moon_water), "光阴似箭 · 日月如梭",
+             cell(mountain_layers, crowd_door), "天时不如地利 · 地利不如人和"),
+            (cell(coins, porridge_pot), "黄金未为贵 · 安乐值钱多",
+             cell(w_ink_paper, library_pavilion), "世上万般皆下品 · 思量唯有读书高"),
+            (cell(stele, w_temple_tower), "世间好语书说尽 · 天下名山僧占多",
+             cell(talisman, water_clock), "为善最乐 · 为恶难逃"),
+        ]),
     }
 
 
