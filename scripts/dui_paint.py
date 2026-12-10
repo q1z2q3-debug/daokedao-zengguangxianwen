@@ -9295,6 +9295,31 @@ def zg_lessons():
             (cell(stele, w_temple_tower), "世间好语书说尽 · 天下名山僧占多",
              cell(talisman, water_clock), "为善最乐 · 为恶难逃"),
         ]),
+
+        39: ("羊有跪乳之恩", "卷下", "课", [
+            (cell(crowd_door, blossom), "羊有跪乳之恩 · 鸦有反哺之义",
+             cell(traveler, water_clock), "你急他未急 · 人闲心不闲"),
+            (cell(talisman, stele), "隐恶扬善 · 执其两端",
+             cell(hut_fence, w_face_heart_friend), "妻贤夫祸少 · 子孝父心宽"),
+            (cell(porridge_pot, waves), "既坠釜甑 · 反顾无益",
+             cell(waves, stream_curves), "翻覆之水 · 收之实难"),
+        ]),
+        40: ("人生知足何时", "卷下", "课", [
+            (cell(water_clock, moon_water), "人生知足何时足 · 人老偷闲且是闲",
+             cell(bamboo, cart), "但有绿杨堪系马 · 处处有路透长安"),
+            (cell(eyes_brows, w_ink_paper), "见者易 · 学者难",
+             cell(coins, porridge_pot), "莫将容易得 · 便作等闲看"),
+            (cell(stele, water_clock), "用心计较般般错 · 退步思量事事难",
+             cell(traveler, road_end), "道路各别 · 养家一般"),
+        ]),
+        41: ("从俭入奢易", "卷下", "课", [
+            (cell(porridge_pot, coins), "从俭入奢易 · 从奢入俭难",
+             cell(w_chant, peony_butterfly), "知音说与知音听 · 不是知音莫与弹"),
+            (cell(coins, flame), "点石化为金 · 人心犹未足",
+             cell(porridge_pot, hut_fence), "信了肚 · 卖了屋"),
+            (cell(blossom, eyes_brows), "他人观花 · 不涉你目",
+             cell(crowd_door, traveler), "他人碌碌 · 不涉你足"),
+        ]),
     }
 
 
