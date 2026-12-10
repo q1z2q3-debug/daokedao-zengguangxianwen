@@ -9320,6 +9320,30 @@ def zg_lessons():
             (cell(blossom, eyes_brows), "他人观花 · 不涉你目",
              cell(crowd_door, traveler), "他人碌碌 · 不涉你足"),
         ]),
+        42: ("谁人不爱子孙", "卷下", "课", [
+            (cell(crowd_door, coins), "谁人不爱子孙贤 · 谁人不爱千钟粟",
+             cell(talisman, eyes_brows), "莫把真心空计较 · 五行不是这题目"),
+            (cell(crowd_door, hut_fence), "与人不和 · 劝人养鹅",
+             cell(hut_fence, w_ink_paper), "与人不睦 · 劝人架屋"),
+            (cell(stele, sun_clear), "但行好事 · 莫问前程",
+             cell(stream_curves, flame), "河狭水急 · 人急计生"),
+        ]),
+        43: ("明知山有虎", "卷下", "课", [
+            (cell(mountain_steep, sword), "明知山有虎 · 莫向虎山行",
+             cell(traveler, road_end), "路不行不到 · 事不为不成"),
+            (cell(crowd_door, w_chant), "人不劝不善 · 钟不打不鸣",
+             cell(w_wine_pot_tea_stove, jue_book), "无钱方断酒 · 临老始看经"),
+            (cell(pagoda, flame), "点塔七层 · 不如暗处一灯",
+             cell(eyes_brows, talisman), "万事劝人休瞒昧 · 举头三尺有神明"),
+        ]),
+        44: ("但存方寸土", "卷下", "课", [
+            (cell(hut_fence, w_face_heart_friend), "但存方寸土 · 留与子孙耕",
+             cell(flame, incense_burner), "灭却心头火 · 剔起佛前灯"),
+            (cell(stele, coins), "惺惺常不足 · 懵懵作公卿",
+             cell(moon_water, mountain_layers), "众星朗朗 · 不如孤月独明"),
+            (cell(crowd_door, road_end), "兄弟相害 · 不如自生",
+             cell(pagoda, coins), "合理可作 · 小利莫争"),
+        ]),
     }
 
 
