@@ -9053,6 +9053,31 @@ def zg_lessons():
             (cell(cart, w_chant), "力微休负重 · 言轻莫劝人",
              cell(crowd_door, hut_fence), "无钱休入众 · 遭难莫寻亲"),
         ]),
+
+        10: ("平生莫作皱眉", "卷上", "课", [
+            (cell(w_face_heart_friend, crowd_door), "平生莫作皱眉事 · 世上应无切齿人",
+             cell(bookmark, guest_bed), "士者国之宝 · 儒为席上珍"),
+            (cell(w_wine_pot_tea_stove, w_chant), "若要断酒法 · 醒眼看醉人",
+             cell(w_face_heart_friend, hut_fence), "求人须求大丈夫 · 济人须济急时无"),
+            (cell(dew_blossom, w_wine_pot_tea_stove), "渴时一滴如甘露 · 醉后添杯不如无",
+             cell(hut_fence, guest_bed), "久住令人贱 · 频来亲也疏"),
+        ]),
+        11: ("酒中不语真君", "卷上", "课", [
+            (cell(w_wine_pot_tea_stove, eyes_brows), "酒中不语真君子 · 财上分明大丈夫",
+             cell(w_scholar_monk, pagoda), "出家如初 · 成佛有余"),
+            (cell(coins, jue_book), "积金千两 · 不如明解经书",
+             cell(horse, hen_pig), "养子不教如养驴 · 养女不教如养猪"),
+            (cell(ox_plow, library_pavilion), "有田不耕仓廪虚 · 有书不读子孙愚",
+             cell(porridge_pot, w_chant), "仓廪虚兮岁月乏 · 子孙愚兮礼义疏"),
+        ]),
+        12: ("同君一席话", "卷上", "课", [
+            (cell(guest_bed, bookmark), "同君一席话 · 胜读十年书",
+             cell(horse, guan_robe), "人不通今古 · 马牛如襟裾"),
+            (cell(crowd_door, w_face_heart_friend), "茫茫四海人无数 · 哪个男儿是丈夫",
+             cell(w_wine_pot_tea_stove, coins), "白酒酿成缘好客 · 黄金散尽为收书"),
+            (cell(w_face_heart_friend, pagoda), "救人一命 · 胜造七级浮屠",
+             cell(gate, fish), "城门失火 · 殃及池鱼"),
+        ]),
     }
 
 
