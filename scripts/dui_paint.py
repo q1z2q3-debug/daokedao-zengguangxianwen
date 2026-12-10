@@ -9128,6 +9128,31 @@ def zg_lessons():
             (cell(hut_fence, crowd_door), "好事不出门 · 恶事传千里",
              cell(w_chant, stele), "贼是小人 · 知过君子"),
         ]),
+
+        19: ("君子固穷", "卷上", "课", [
+            (cell(stele, w_chant), "君子固穷 · 小人穷斯滥也",
+             cell(hut_fence, coins), "贫穷自在 · 富贵多忧"),
+            (cell(w_face_heart_friend, w_chant), "不以我为德 · 反以我为仇",
+             cell(stele, path_flowers), "宁向直中取 · 不可曲中求"),
+            (cell(eyes_brows, mountain_layers), "人无远虑 · 必有近忧",
+             cell(w_face_heart_friend, moon_water), "知我者为我心忧 · 不知我者谓我何求"),
+        ]),
+        20: ("晴天不肯去", "卷上", "课", [
+            (cell(sun_clear, rain_sky), "晴天不肯去 · 只待雨淋头",
+             cell(water_clock, stream_curves), "成事莫说 · 覆水难收"),
+            (cell(w_chant, crowd_door), "是非只为多开口 · 烦恼皆因强出头",
+             cell(w_face_heart_friend, incense_burner), "忍得一时之气 · 免得百日之忧"),
+            (cell(tortoise_shell, hut_fence), "近来学得乌龟法 · 得缩头时且缩头",
+             cell(gate, stele), "惧法朝朝乐 · 欺公日日忧"),
+        ]),
+        21: ("人生一世", "卷上", "课", [
+            (cell(spring_grass, hut_fence), "人生一世 · 草生一春",
+             cell(w_snow_frost_hair, w_ink_paper), "黑发不知勤学早 · 看看又是白头翁"),
+            (cell(moon_water, w_face_heart_friend), "月到十五光明少 · 人到中年万事休",
+             cell(crowd_door, cart), "儿孙自有儿孙福 · 莫为儿孙作马牛"),
+            (cell(incense_burner, mountain_layers), "人生不满百 · 常怀千岁忧",
+             cell(w_wine_pot_tea_stove, moon_water), "今朝有酒今朝醉 · 明日愁来明日忧"),
+        ]),
     }
 
 
