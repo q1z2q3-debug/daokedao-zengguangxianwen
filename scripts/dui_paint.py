@@ -9029,6 +9029,30 @@ def zg_lessons():
             (cell(waves, road_end), "长江后浪推前浪 · 世上新人赶旧人",
              cell(moon_water, peach_spring), "近水楼台先得月 · 向阳花木早逢春"),
         ]),
+        7: ("君行早", "卷上", "课", [
+            (cell(traveler, mountain_steep), "君行早 · 更有早行人",
+             cell(pine, w_face_heart_friend), "莫信直中直 · 须防仁不仁"),
+            (cell(pine, w_chant), "山中有直树 · 世上无直人",
+             cell(blossom, sun), "自恨枝无叶 · 莫怨太阳偏"),
+            (cell(incense_burner, hexagram), "大家都是命 · 半点不由人",
+             cell(spring_grass, ox_plow), "一年之计在于春 · 一生之计在于勤"),
+        ]),
+        8: ("责人之心责己", "卷上", "课", [
+            (cell(eyes_brows, w_face_heart_friend), "责人之心责己 · 恕己之心恕人",
+             cell(w_wine_pot_tea_stove, gate), "守口如瓶 · 防意如城"),
+            (cell(w_chant, w_face_heart_friend), "宁可人负我 · 切莫我负人",
+             cell(w_ink_paper, eyes_brows), "再三须慎意 · 第一莫欺心"),
+            (cell(tiger, crowd_door), "虎生犹可近 · 人熟不堪亲",
+             cell(crowd_door, w_chant), "来说是非者 · 便是是非人"),
+        ]),
+        9: ("远水难救近火", "卷上", "课", [
+            (cell(stream_curves, hut_fence), "远水难救近火 · 远亲不如近邻",
+             cell(w_wine_pot_tea_stove, w_chant), "有茶有酒多兄弟 · 急难何曾见一人"),
+            (cell(bookmark, go_board), "人情似纸张张薄 · 世事如棋局局新",
+             cell(pine_bamboo, w_face_heart_friend), "山中也有千年树 · 世上难逢百岁人"),
+            (cell(cart, w_chant), "力微休负重 · 言轻莫劝人",
+             cell(crowd_door, hut_fence), "无钱休入众 · 遭难莫寻亲"),
+        ]),
     }
 
 
