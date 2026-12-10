@@ -9042,7 +9042,7 @@ def zg_lessons():
              cell(w_wine_pot_tea_stove, gate), "守口如瓶 · 防意如城"),
             (cell(w_chant, w_face_heart_friend), "宁可人负我 · 切莫我负人",
              cell(w_ink_paper, eyes_brows), "再三须慎意 · 第一莫欺心"),
-            (cell(tiger, crowd_door), "虎生犹可近 · 人熟不堪亲",
+            (cell(hound, crowd_door), "虎生犹可近 · 人熟不堪亲",
              cell(crowd_door, w_chant), "来说是非者 · 便是是非人"),
         ]),
         9: ("远水难救近火", "卷上", "课", [
@@ -9077,6 +9077,31 @@ def zg_lessons():
              cell(w_wine_pot_tea_stove, coins), "白酒酿成缘好客 · 黄金散尽为收书"),
             (cell(w_face_heart_friend, pagoda), "救人一命 · 胜造七级浮屠",
              cell(gate, fish), "城门失火 · 殃及池鱼"),
+        ]),
+
+        13: ("庭前生瑞草", "卷上", "课", [
+            (cell(blossom, hut_fence), "庭前生瑞草 · 好事不如无",
+             cell(coins, ox_plow), "欲求生富贵 · 须下死工夫"),
+            (cell(library_pavilion, wind_sweep), "百年成之不足 · 一旦败之有余",
+             cell(w_face_heart_friend, stele), "人心似铁 · 官法如炉"),
+            (cell(w_chant, flame), "善化不足 · 恶化有余",
+             cell(stream_curves, crowd_door), "水太清则无鱼 · 人至察则无徒"),
+        ]),
+        14: ("知者减半", "卷上", "课", [
+            (cell(eyes_brows, w_chant), "知者减半 · 省者全无",
+             cell(crowd_door, guest_bed), "在家由父 · 出家从夫"),
+            (cell(crowd_door, w_face_heart_friend), "痴人畏妇 · 贤女敬夫",
+             cell(w_chant, wind_sweep), "是非终日有 · 不听自然无"),
+            (cell(stele, coins), "宁可正而不足 · 不可邪而有余",
+             cell(incense_burner, hexagram), "宁可信其有 · 不可信其无"),
+        ]),
+        15: ("竹篱茅舍风光", "卷上", "课", [
+            (cell(hut_fence, w_temple_tower), "竹篱茅舍风光好 · 道院僧堂终不如",
+             cell(incense_burner, hexagram), "命里有时终须有 · 命里无时莫强求"),
+            (cell(w_temple_tower, library_pavilion), "道院迎仙客 · 书堂隐相儒",
+             cell(bamboo, lotus_fish), "庭栽栖凤竹 · 池养化龙鱼"),
+            (cell(w_chant, w_face_heart_friend), "结交须胜己 · 似我不如无",
+             cell(guest_bed, wind_sweep), "但看三五日 · 相见不如初"),
         ]),
     }
 
