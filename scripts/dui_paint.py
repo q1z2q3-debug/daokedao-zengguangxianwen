@@ -9368,6 +9368,30 @@ def zg_lessons():
             (cell(stele, sword), "礼义生于富足，盗贼出于贫穷",
              cell(moon_water, waves), "天上众星皆拱北，世间无水不朝东"),
         ]),
+        48: ("君子安平", "卷下", "课", [
+            (cell(mountain_layers, stele), "君子安平，达人知命",
+             cell(porridge_pot, flame), "忠言逆耳利于行，良药苦口利于病"),
+            (cell(sun_clear, stream_curves), "顺天者存，逆天者亡",
+             cell(coins, sword), "人为财死，鸟为食亡"),
+            (cell(w_face_heart_friend, gate), "夫妻相合好，琴瑟与笙簧",
+             cell(hut_fence, crowd_door), "有儿贫不久，无子富不长"),
+        ]),
+        49: ("善必寿老", "卷下", "课", [
+            (cell(stele, sun_clear), "善必寿老，恶必早亡",
+             cell(w_wine_pot_tea_stove, flame), "爽口食多偏作药，快心事过恐生殃"),
+            (cell(coins, mountain_layers), "富贵定要安本分，贫穷不必枉思量",
+             cell(stream_curves, blossom), "画水无风空作浪，绣花虽好不闻香"),
+            (cell(coins, porridge_pot), "贪他一斗米，失却半年粮",
+             cell(sword, coins), "争他一脚豚，反失一肘羊"),
+        ]),
+        50: ("龙归晚洞云犹", "卷下", "课", [
+            (cell(mountain_layers, waves), "龙归晚洞云犹湿，麝过春山草木香",
+             cell(eyes_brows, w_face_heart_friend), "平生只会量人短，何不回头把自量"),
+            (cell(traveler, road_end), "见善如不及，见恶如探汤",
+             cell(porridge_pot, cart), "人贫志短，马瘦毛长"),
+            (cell(flame, crowd_door), "自家心里急，他人未知忙",
+             cell(coins, talisman), "贫无达士将金赠，病有高人说药方"),
+        ]),
     }
 
 
